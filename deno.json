@@ -1,5 +1,8 @@
 {
   "tasks": {
     "bench": "deno run --allow-read benchmark.ts"
+  },
+  "fmt": {
+    "lineWidth": 100
   }
 }
